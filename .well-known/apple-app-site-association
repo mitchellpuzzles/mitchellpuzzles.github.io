@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A5QC4UK867.com.danielmitchell.marbleregions"],
+        "components": [{ "/": "/beat/*", "comment": "a friend's challenge: Can you beat my time?" }]
+      }
+    ]
+  }
+}
