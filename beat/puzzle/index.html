@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you solve this puzzle? · Marble Regions</title>
+<meta name="description" content="A friend sent you a logic puzzle. One marble per row, column and color, and they never touch.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marble Regions">
+<meta property="og:title" content="Can you solve this puzzle?">
+<meta property="og:description" content="Play the same puzzle in Marble Regions. One marble per row, column and color, and they never touch.">
+<meta property="og:image" content="https://mitchellpuzzles.github.io/puzzle.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Marble Regions puzzle: Can you solve this puzzle?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.png">
+<style>:root{--bg:#EEEDF3;--paper:#fff;--ink:#1F1D2B;--muted:#5E5B6E;--accent:#3F5BD8}@media (prefers-color-scheme:dark){:root{--bg:#14131B;--paper:#211F2B;--ink:#ECEAF4;--muted:#A8A5B8;--accent:#93A6FF}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}main{max-width:520px;margin:0 auto;padding:28px 20px 48px;text-align:center}img{width:100%;border-radius:18px;margin:0 0 18px}h1{margin:0 0 14px;font-size:28px;line-height:1.2}p{margin:0 0 14px}a.b{display:block;margin:0 0 12px;padding:15px 20px;border-radius:16px;font-weight:700;text-decoration:none;background:var(--accent);color:#fff}a.o{background:var(--paper);color:var(--accent)}@media (prefers-color-scheme:dark){a.b:not(.o){color:#14131B}}.m{color:var(--muted);font-size:15px}[hidden]{display:none!important}</style>
+</head><body><main>
+<img src="../../puzzle.png" alt="">
+<h1 id="h">Can you solve this puzzle?</h1>
+<p id="new">New to Marble Regions? Get the free game, then tap your friend’s link again.</p>
+<a class="b" id="get" href="https://apps.apple.com/app/id6825457106">Get it on the App Store</a>
+<a class="b o" id="open" href="#" hidden>I have the game: open the puzzle</a>
+<p class="m" id="upd">If the puzzle doesn’t open, update the game first.</p>
+</main>
+<script>
+/* The page behind a puzzle sent without a time ("Share puzzle", from 1.2.1; ../index.html is the challenge's), for anyone the link didn't take straight into the game: no game yet, an older version, or a
+   chat app that opens links in its own browser. ANDROID_LIVE: set to true once the game is on Google Play. */
+var ANDROID_LIVE = false;
+var T = { // title, new here, App Store, Google Play, open, update
+  en: ['Can you solve this puzzle?', 'New to Marble Regions? Get the free game, then tap your friend’s link again.', 'Get it on the App Store', 'Get it on Google Play', 'I have the game: open the puzzle', 'If the puzzle doesn’t open, update the game first.'],
+  he: ['תצליחו לפתור את החידה הזו?', 'עוד אין לכם את Marble Regions? הורידו את המשחק בחינם ולחצו שוב על הקישור.', 'להורדה מ-App Store', 'להורדה מ-Google Play', 'יש לי את המשחק: לפתוח את החידה', 'אם החידה לא נפתחת, עדכנו קודם את המשחק.'],
+  es: ['¿Puedes resolver este puzle?', '¿Aún no tienes Marble Regions? Descarga el juego gratis y vuelve a tocar el enlace.', 'Descargar en el App Store', 'Descargar en Google Play', 'Ya tengo el juego: abrir el puzle', 'Si el puzle no se abre, actualiza antes el juego.'],
+  fr: ['Tu peux résoudre ce puzzle ?', 'Pas encore Marble Regions ? Télécharge le jeu gratuit, puis touche à nouveau le lien.', 'Télécharger sur l’App Store', 'Télécharger sur Google Play', 'J’ai le jeu : ouvrir le puzzle', 'Si le puzzle ne s’ouvre pas, mets d’abord le jeu à jour.'],
+  de: ['Löst du dieses Rätsel?', 'Noch kein Marble Regions? Lade das kostenlose Spiel und tippe dann noch einmal auf den Link.', 'Im App Store laden', 'Bei Google Play laden', 'Ich habe das Spiel: Rätsel öffnen', 'Falls sich das Rätsel nicht öffnet, aktualisiere zuerst das Spiel.'],
+  pt: ['Consegue resolver este desafio?', 'Ainda não tem Marble Regions? Baixe o jogo grátis e toque no link de novo.', 'Baixar na App Store', 'Baixar no Google Play', 'Já tenho o jogo: abrir o desafio', 'Se o desafio não abrir, atualize o jogo primeiro.'],
+  it: ['Riesci a risolvere questo puzzle?', 'Non hai ancora Marble Regions? Scarica il gioco gratis e tocca di nuovo il link.', 'Scarica dall’App Store', 'Scarica da Google Play', 'Ho il gioco: apri il puzzle', 'Se il puzzle non si apre, aggiorna prima il gioco.'],
+  nl: ['Kun jij deze puzzel oplossen?', 'Nog geen Marble Regions? Download het gratis spel en tik daarna opnieuw op de link.', 'Download in de App Store', 'Download via Google Play', 'Ik heb het spel: open de puzzel', 'Gaat de puzzel niet open? Werk dan eerst het spel bij.'],
+  pl: ['Rozwiążesz tę łamigłówkę?', 'Nie masz jeszcze Marble Regions? Pobierz darmową grę i naciśnij link jeszcze raz.', 'Pobierz z App Store', 'Pobierz z Google Play', 'Mam już grę: otwórz łamigłówkę', 'Jeśli łamigłówka się nie otwiera, najpierw zaktualizuj grę.'],
+  tr: ['Bu bulmacayı çözebilir misin?', 'Marble Regions sende yok mu? Ücretsiz oyunu indir, sonra bağlantıya tekrar dokun.', 'App Store’dan indir', 'Google Play’den indir', 'Oyun bende var: bulmacayı aç', 'Bulmaca açılmazsa önce oyunu güncelle.'],
+  ja: ['このパズル、解ける?', 'Marble Regionsは初めて?無料のゲームを入手して、もう一度リンクをタップしてください。', 'App Storeで入手', 'Google Playで入手', 'ゲームを持っている:パズルを開く', '開かないときは、先にゲームをアップデートしてください。'],
+  ko: ['이 퍼즐, 풀 수 있어?', 'Marble Regions가 처음인가요? 무료 게임을 받은 뒤 링크를 다시 누르세요.', 'App Store에서 받기', 'Google Play에서 받기', '게임이 있어요: 퍼즐 열기', '퍼즐이 열리지 않으면 먼저 게임을 업데이트하세요.']
+};
+var ls = navigator.languages || [navigator.language || 'en'], lang = 'en';
+for (var i = 0; i < ls.length; i++) { var c = ls[i].toLowerCase().split('-')[0]; if (c === 'iw') c = 'he'; if (T[c]) { lang = c; break; } }
+var t = T[lang], el = function (id) { return document.getElementById(id); };
+document.documentElement.lang = lang; if (lang === 'he') document.body.dir = 'rtl';
+el('h').textContent = t[0];
+el('new').textContent = t[1]; el('get').textContent = t[2]; el('open').textContent = t[4]; el('upd').textContent = t[5];
+var ua = navigator.userAgent, android = /Android/.test(ua), phone = android || /iPhone|iPad|iPod/.test(ua);
+if (android) { if (ANDROID_LIVE) { el('get').textContent = t[3]; el('get').href = 'https://play.google.com/store/apps/details?id=com.mitchellpuzzles.marbleregions'; } }
+if (phone && location.search.length > 1) { el('open').hidden = false; el('open').href = 'marbleregions://beat/puzzle' + location.search; } else el('upd').hidden = true;
+</script>
+</body></html>
